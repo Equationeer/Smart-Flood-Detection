@@ -1,5 +1,7 @@
 # Smart Flood Detection & Alert System — IoT Dashboard
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel)](https://smart-flood-detection.vercel.app/)
+
 A full-stack, responsive IoT monitoring dashboard built for the **Smart Flood Detection and Alert System** prototype (Arduino Nano + multiple sensors + configurable ThingSpeak/ThingsBoard cloud integration).
 
 ## Architecture
